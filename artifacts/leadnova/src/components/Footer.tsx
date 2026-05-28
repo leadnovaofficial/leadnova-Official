@@ -43,7 +43,7 @@ export function Footer() {
             <ul className="space-y-3">
               <li><a href="#faq" className="text-sm text-muted-foreground hover:text-foreground transition-colors">FAQ</a></li>
               <li><a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact Us</a></li>
-              <li><a href="mailto:support@leadnova.io" className="text-sm text-muted-foreground hover:text-foreground transition-colors">support@leadnova.io</a></li>
+              <li><a href="mailto:support@leadnova.io.com" className="text-sm text-muted-foreground hover:text-foreground transition-colors">support@leadnova.io.com</a></li>
             </ul>
           </div>
         </div>

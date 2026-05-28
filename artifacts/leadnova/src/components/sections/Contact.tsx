@@ -102,8 +102,8 @@ export function Contact() {
               </p>
               <p className="text-sm text-muted-foreground">
                 Questions in the meantime?{" "}
-                <a href="mailto:support@leadnova.io" className="text-primary hover:underline font-medium">
-                  support@leadnova.io
+                <a href="mailto:support@leadnova.io.com" className="text-primary hover:underline font-medium">
+                  support@leadnova.io.com
                 </a>
               </p>
             </motion.div>
@@ -221,8 +221,8 @@ export function Contact() {
               <p className="text-center text-xs text-muted-foreground">
                 By submitting, you agree to our privacy policy. No spam — ever.
                 Questions? Email{" "}
-                <a href="mailto:support@leadnova.io" className="text-primary hover:underline">
-                  support@leadnova.io
+                <a href="mailto:support@leadnova.io.com" className="text-primary hover:underline">
+                  support@leadnova.io.com
                 </a>
               </p>
             </motion.form>
@@ -235,9 +235,9 @@ export function Contact() {
             transition={{ delay: 0.4 }}
             className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-muted-foreground"
           >
-            <a href="mailto:support@leadnova.io" className="flex items-center gap-2 hover:text-foreground transition-colors">
+            <a href="mailto:support@leadnova.io.com" className="flex items-center gap-2 hover:text-foreground transition-colors">
               <Mail className="h-4 w-4 text-primary" />
-              support@leadnova.io
+              support@leadnova.io.com
             </a>
             <span className="hidden sm:block text-border/50">|</span>
             <span className="flex items-center gap-2">

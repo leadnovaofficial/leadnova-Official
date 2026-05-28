@@ -20,7 +20,7 @@ const plans = [
     title: "Revenue Share",
     highlight: "10%",
     subtitle: "Of revenue from that lead",
-    description: "For every lead that converts to a paying client, we earn 10% of the revenue they generate — for as long as you work with them.",
+    description: "For every lead that converts to a paying client, we earn 10% of the revenue they generate — for the first 12 months of that client relationship.",
     points: [
       "Shared upside, true partnership",
       "Ongoing alignment of incentives",

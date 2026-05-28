@@ -30,7 +30,7 @@ const steps = [
     number: "05",
     icon: <Handshake className="h-6 w-6 text-white" />,
     title: "Revenue Partnership",
-    description: "When a qualified lead becomes a client, our 10% revenue share model kicks in — creating a true long-term alignment of incentives.",
+    description: "When a qualified lead becomes a client, our 10% revenue share model kicks in for the first 12 months — creating a clear, time-bound alignment of incentives.",
   },
 ];
 

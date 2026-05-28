@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "How is LeadNova different from Belkins, CIENCE, or Callbox?",
-    a: "All three charge monthly retainers regardless of results. LeadNova operates on a 100% performance-based model — you pay only when qualified leads are delivered. We also offer a 10% revenue share model, creating a true long-term partnership no traditional agency offers.",
+    a: "All three charge monthly retainers regardless of results. LeadNova operates on a 100% performance-based model — you pay only when qualified leads are delivered. We also offer a 10% revenue share for the first 12 months of each converted client relationship, creating a time-bound alignment no traditional agency offers.",
   },
   {
     q: "What does the AI targeting actually do?",
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: "What happens with the 10% revenue share?",
-    a: "When a qualified lead we delivered converts into a paying client, we receive 10% of the revenue they generate for as long as you continue working with them. This creates a genuine partnership — our income grows with your client relationships, not just with new lead volume.",
+    a: "When a qualified lead we delivered converts into a paying client, we receive 10% of the revenue they generate for the first 12 months of that client relationship. After 12 months, the revenue share ends — the client is fully yours with no ongoing commission.",
   },
   {
     q: "Is there a minimum commitment?",

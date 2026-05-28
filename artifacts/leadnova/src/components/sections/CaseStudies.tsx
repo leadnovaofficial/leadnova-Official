@@ -34,7 +34,7 @@ const caseStudies = [
     industry: "Professional Services",
     company: "B2B Consulting Firm",
     result: "$850K in new contracts within 6 months",
-    revenue: "10% revenue share = fully aligned growth",
+    revenue: "10% revenue share for 12 months = fully aligned growth",
     metric: "$850K",
     metricLabel: "New Revenue",
     metricIcon: <DollarSign className="h-5 w-5 text-purple-400" />,
