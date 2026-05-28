@@ -1,0 +1,69 @@
+You are an expert B2B web designer and high-converting copywriter. Create a complete, modern, professional, and persuasive website structure + copy for LeadNova.
+Company Details:
+
+Company Name: LeadNova
+Domain: leadnova.io
+Support Email: support@leadnova.io
+Logo: Use the provided logo with blue-to-teal-to-purple gradient and white stylized "N" icon.
+
+Headline / Tagline:
+"Business Development Consultant | Helping Startups & SMEs Drive Revenue, Scale Faster & Build Strategic Partnerships"
+Positioning:
+Position LeadNova as a smarter, performance-only alternative to traditional lead generation agencies like Belkins, CIENCE, and Callbox. Key differentiators:
+
+Pure performance-based model (No monthly retainers or upfront fees)
+Heavy use of AI + Automation for faster, higher-quality results
+Aligned incentives through commission + revenue share
+
+Key Message:
+We help businesses across all industries generate high-quality B2B leads using AI-powered tools, automation, and strategic outreach. You only pay when we deliver results.
+Core Services:
+
+AI-Driven Lead Generation & Precise Audience Targeting
+Automated Outreach & Sales Pipeline Acceleration
+Sales & Business Development Team Training
+Strategic Partnership Development
+Qualified Lead Delivery
+
+Revenue Model:
+
+15-20% commission per successful qualified lead
+10% revenue share on the total revenue generated from that lead for as long as the client continues working with them
+
+Website Structure:
+
+Hero Section (Strong headline, subheadline, and primary CTA: “Get Qualified Leads”)
+The Problem (Challenges with traditional lead generation agencies)
+Our Solution (AI-powered business development with performance-based results)
+How It Works (4-5 step clear process)
+AI & Automation Advantage
+Industries We Serve (SaaS, E-commerce, Fintech, Healthtech, Professional Services, and more)
+Our Business Model (Transparent explanation of 15-20% per lead + 10% revenue share + “No Monthly Retainers”)
+Why Choose LeadNova (Competitive advantages over traditional agencies)
+Success Stories / Case Studies (Placeholders)
+FAQs (Include 10–12 strong FAQs)
+Contact / Get Started (Form + CTA)
+
+Design Guidelines:
+
+Primary color scheme: Blue, teal, and purple gradients from the logo
+Modern, clean, minimal, and tech-professional design
+Support light and dark modes
+Plenty of white space, subtle animations, and premium feel
+Fully mobile responsive
+
+For each section, provide:
+
+Section Name
+Headline
+Subheadline
+Body copy / Bullet points
+Suggested visual elements (including how to use the logo and gradient colors)
+CTA recommendations (if applicable)
+
+Also provide:
+
+Recommended SEO Meta Title and Meta Description for the homepage
+Suggested internal page structure (Home, Services, Industries, About, Contact, etc.)
+
+Tone: Professional, confident, modern, tech-savvy, and trustworthy.
